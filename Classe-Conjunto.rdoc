@@ -1,7 +1,10 @@
 Explicação do Código: CLASSE CONJUNTO
 
  
- *  MÉTODO INSERIR:
+ *  MÉTODO INSERIR
+ O que ele faz:
+
+
 
     public String inserir(String elemento){
         if (elementos.contains(elemento)){
@@ -14,7 +17,8 @@ Explicação do Código: CLASSE CONJUNTO
     }
 
 
- *  MÉTODO PERTENCE: 
+ *  MÉTODO PERTENCE
+ O que ele faz:
 
     public Boolean pertence(String elemento){
         if(elementos.contains(elemento)){
@@ -27,6 +31,7 @@ Explicação do Código: CLASSE CONJUNTO
     
 
   * MÉTODO CONTÉM
+   O que ele faz:
   
     public Boolean contem(ArrayList listElementos){
         Boolean status = true;
@@ -41,10 +46,10 @@ Explicação do Código: CLASSE CONJUNTO
             return status;
             }   
         
-   * MÉTODO IMPRIMIR 
+   * MÉTODO IMPRIMIR
+    O que ele faz:
 
     public String imprimir() {
         return "Conjunto{" + "Conjunto" + nome + " {" + elementos + '}';
-    }
-}
+    } }
 
