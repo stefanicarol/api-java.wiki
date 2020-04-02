@@ -46,6 +46,5 @@ Explicação do Código: CLASSE CONJUNTO
     public String imprimir() {
         return "Conjunto{" + "Conjunto" + nome + " {" + elementos + '}';
     }
-    
 }
 
