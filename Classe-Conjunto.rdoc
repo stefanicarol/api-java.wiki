@@ -33,7 +33,8 @@ public class Conjunto {
         this.elementos = elementos;
     }
     
-    
+  MÉTODO INSERIR:
+
     public String inserir(String elemento){
         if (elementos.contains(elemento)){
             return "já possui";
