@@ -67,24 +67,7 @@ public class Conjunto {
             }
             return status;
             }   
-    
-    
-//    public String uniao(ArrayList listElementos){
-//        
-//        if (uniao.elementoNeutro(elementos,listElementos).equals(true)){
-//            return imprimir();
-//        }
-//        
-//        if(uniao.idempotencia(elementos,listElementos).equals(true)){
-//            return imprimir();
-//        }
-//        return null;
-//        
-//        
-//    } 
-    
-    
-    
+        
     
     public String imprimir() {
         return "Conjunto{" + "Conjunto" + nome + " {" + elementos + '}';
