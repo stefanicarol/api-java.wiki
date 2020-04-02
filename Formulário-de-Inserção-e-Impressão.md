@@ -1,16 +1,16 @@
 ![form](https://uploaddeimagens.com.br/images/002/564/245/full/discreta.PNG?1585785580)
 
 
-*** Em Criar Conjunto **
+** Em Criar Conjunto **
 ..... explicar
 
-*** Em Elementos**
+** Em Elementos**
 ..... explicar
 
-*** Inserir**
+** Inserir**
 ..... explicar
 
-*** Atualizar**
+** Atualizar**
 ..... explicar
 
 *** Em Saída**
