@@ -2,11 +2,16 @@
 
 
 * Em Criar Conjunto 
+..... explicar
 
 * Em Elementos
+..... explicar
 
 * Inserir
+..... explicar
 
 * Atualizar
+..... explicar
 
 * Em Saída
+..... explicar
