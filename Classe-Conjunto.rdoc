@@ -1,39 +1,7 @@
-Explicação do Código:
+Explicação do Código: CLASSE CONJUNTO
 
  
-public class Conjunto {
-    
-    private String nome;
-    ArrayList<String> elementos = new ArrayList();
-
-    public Conjunto() {
-        
-    }
-    
-    public Conjunto(String nome) {
-        this.nome = nome;
-    }
-    
-   
-    public String getNome() {
-        return nome;
-    }
-
-
-    public ArrayList<String> getElementos() {
-        return elementos;
-    }
-
-    public void setNome(String nome) {
-        this.nome = nome;
-    }
-
-
-    public void setElementos(ArrayList<String> elementos) {
-        this.elementos = elementos;
-    }
-    
-  MÉTODO INSERIR:
+ *  MÉTODO INSERIR:
 
     public String inserir(String elemento){
         if (elementos.contains(elemento)){
@@ -44,7 +12,10 @@ public class Conjunto {
             return "Adicionado";
         }
     }
-    
+
+
+ *  MÉTODO PERTENCE: 
+
     public Boolean pertence(String elemento){
         if(elementos.contains(elemento)){
             return true;
@@ -54,7 +25,9 @@ public class Conjunto {
         }  
     }
     
-    
+
+  * MÉTODO CONTÉM
+  
     public Boolean contem(ArrayList listElementos){
         Boolean status = true;
             for(Object el:listElementos){
@@ -68,7 +41,8 @@ public class Conjunto {
             return status;
             }   
         
-    
+   * MÉTODO IMPRIMIR 
+
     public String imprimir() {
         return "Conjunto{" + "Conjunto" + nome + " {" + elementos + '}';
     }
