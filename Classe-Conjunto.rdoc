@@ -1,7 +1,7 @@
 Explicação do Código: CLASSE CONJUNTO
 
  
- *  MÉTODO INSERIR
+ *  ((*MÉTODO INSERIR*)) 
  O que ele faz:
 
 
