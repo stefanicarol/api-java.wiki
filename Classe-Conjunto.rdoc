@@ -1,3 +1,6 @@
+((*=== Explicação do Código:*))
+
+
 package Classes;
 import Classes.Verificacao.uniao;
 import java.util.ArrayList;
